@@ -1,0 +1,6 @@
+105|Veri Yapilari ve Algoritmalar|Ahmet Yilmaz|420
+102|C++ ile Nesne Tabanli Programlama|Zeynep Kaya|310
+108|Isletim Sistemleri Temelleri|Mehmet Demir|560
+101|Ayrik Matematik ve Mantik|Elif Sahin|240
+104|Veritabani Yonetim Sistemleri|Caner Aydin|385
+107|Bilgisayar Aglarina Giris|Selin Arslan|195
