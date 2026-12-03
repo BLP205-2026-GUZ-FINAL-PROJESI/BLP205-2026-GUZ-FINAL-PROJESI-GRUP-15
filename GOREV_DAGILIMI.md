@@ -2,8 +2,8 @@
 
 **Ders:** BLP 205 - Veri Yapıları (2026-2027 Güz Dönemi)  
 **Proje:** Kampüs Kütüphanesi ve Öğrenci Hizmetleri Otomasyonu  
-**Grup No:** [Grup Numaranızı Yazınız]  
-**GitHub Deposu:** [GitHub Depo Linkinizi Yazınız]
+**Grup No:** 15  
+**GitHub Deposu:** https://github.com/BLP205-2026-GUZ-FINAL-PROJESI/BLP205-2026-GUZ-FINAL-PROJESI-GRUP-15
 
 ---
 
